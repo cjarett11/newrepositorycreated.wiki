@@ -1,4 +1,17 @@
-# Table of Contents
+# Overview
+
+Here you can find a set of example pages. You can use them as guidance on how to organize you own pages.
+
+# Instructions
+
+1. Choose the Project to document.
+2. Define something.
+3. Define the job to done.
+4. Publish the data on the web.
+
+# Templates
+
+nvoq[erb e[orenv rigj13g3 13g30ghr rw0ghqjn13[ig09hr3gl[  jnigqpiurv vir dv[UI 39g`ijrg jioj[iriv iro[qein
 
 1. [Introduction](https://www.youtube.com/watch?v=Fz_B4SvS48o)
 
